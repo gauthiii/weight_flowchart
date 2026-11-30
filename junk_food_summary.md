@@ -1,18 +1,18 @@
 # Junk food I buy most often
 
-From my expense sheet, Aug 2023 – Nov 26, 2026. Generated 2026-11-29 by `update_sheet.py`.
+From my expense sheet, Aug 2023 – Nov 30, 2026. Generated 2026-11-30 by `update_sheet.py`.
 
 ## Summary table
 
 | # | Item | Times bought | $ spent | Est. kcal per purchase | Total kcal | Weight equivalent |
 |---|---|---|---|---|---|---|
-| 1 | Biryani (restaurant / Uber Eats) | 136 | $2,261 | 1,200 | 163,200 | 46.6 lb / 21.2 kg |
+| 1 | Biryani (restaurant / Uber Eats) | 138 | $2,294 | 1,200 | 165,600 | 47.3 lb / 21.5 kg |
 | 2 | Popeyes / KFC / fried chicken | 66 | $764 | 1,100 | 72,600 | 20.7 lb / 9.4 kg |
 | 3 | Maggi / Top Ramen | 40 | $138 | 1,800 | 72,000 | 20.6 lb / 9.3 kg |
 | 4 | Burger King / burger meals | 70 | $1,055 | 1,000 | 70,000 | 20.0 lb / 9.1 kg |
-| 5 | Frozen nuggets / strips / patties | 42 | $287 | 1,500 | 63,000 | 18.0 lb / 8.2 kg |
-| 6 | Nutella / chocolate spread | 30 | $102 | 2,000 | 60,000 | 17.1 lb / 7.8 kg |
-| 7 | Ice cream | 49 | $247 | 1,200 | 58,800 | 16.8 lb / 7.6 kg |
+| 5 | Frozen nuggets / strips / patties | 43 | $293 | 1,500 | 64,500 | 18.4 lb / 8.4 kg |
+| 6 | Nutella / chocolate spread | 31 | $108 | 2,000 | 62,000 | 17.7 lb / 8.0 kg |
+| 7 | Ice cream | 50 | $250 | 1,200 | 60,000 | 17.1 lb / 7.8 kg |
 | 8 | Ghee / butter † | 15 | $40 | 3,000 | 45,000 | 12.9 lb / 5.8 kg |
 | 9 | Fudge / brownies / cake / cookies | 60 | $237 | 700 | 42,000 | 12.0 lb / 5.4 kg |
 | 10 | Pizza (Pizza Hut, Domino's, frozen) | 36 | $183 | 1,000 | 36,000 | 10.3 lb / 4.7 kg |
@@ -20,7 +20,7 @@ From my expense sheet, Aug 2023 – Nov 26, 2026. Generated 2026-11-29 by `updat
 | 12 | Sunny D / orange juice | 74 | $173 | 480 | 35,520 | 10.1 lb / 4.6 kg |
 | 13 | Chips (Lays, Cheetos, Pringles, Kurkure, Bhujia) | 37 | $99 | 900 | 33,300 | 9.5 lb / 4.3 kg |
 | 14 | Chocolate bars (Reese's, Hershey's, Kit Kat) | 73 | $311 | 450 | 32,850 | 9.4 lb / 4.3 kg |
-| 15 | Soda (Fanta, Mtn Dew, Coke, fountain) | 129 | $237 | 250 | 32,250 | 9.2 lb / 4.2 kg |
+| 15 | Soda (Fanta, Mtn Dew, Coke, fountain) | 131 | $239 | 250 | 32,750 | 9.4 lb / 4.2 kg |
 | 16 | Hot dogs / franks / bologna / sausage / buns | 39 | $53 | 800 | 31,200 | 8.9 lb / 4.0 kg |
 | 17 | Popcorn (Act II packs) | 19 | $35 | 1,500 | 28,500 | 8.1 lb / 3.7 kg |
 | 18 | Buffets / parotta / other restaurant | 21 | $273 | 1,300 | 27,300 | 7.8 lb / 3.5 kg |
@@ -32,16 +32,16 @@ From my expense sheet, Aug 2023 – Nov 26, 2026. Generated 2026-11-29 by `updat
 | 24 | Monster / Red Bull | 44 | $166 | 230 | 10,120 | 2.9 lb / 1.3 kg |
 | 25 | Oreo milkshakes | 9 | $67 | 700 | 6,300 | 1.8 lb / 0.8 kg |
 | 26 | Fries | 5 | $11 | 400 | 2,000 | 0.6 lb / 0.3 kg |
-| | **Total** | **1,118** | **$7,461** | | **1,049,340 kcal** | **~300 lb / 136 kg** |
+| | **Total** | **1,125** | **$7,512** | | **1,056,940 kcal** | **~302 lb / 137 kg** |
 
 † Cooking staples (ghee, butter, sugar, condiments): these last a long time and are shared, so their calorie numbers are the roughest guesses here.
 
 ## What stands out
 
-- **2026 is much worse than the earlier years.** Of all the purchases since August 2023, 2026 so far has 94 of the 136 biryanis, 86 of the 129 sodas and 34 of the 44 energy drinks. Your junk-food rate went from about 710 kcal/day before 2026 to about 1,290 kcal/day in 2026.
-- **Biryani is the biggest problem.** It's the top item by calories and by money ($2,261 spent), and you've had it about 2.0 times a week in 2026.
-- **Drinks add up even though each one seems small.** Sunny D, Soda and Monster together are 247 purchases, about 78,000 kcal or 22 lb.
-- **Takeout is where the money goes.** Biryani, burgers, fried chicken, pizza, Subway and other restaurant meals account for $4,855, 65% of the $7,461 spent on everything in this table.
+- **2026 is much worse than the earlier years.** Of all the purchases since August 2023, 2026 so far has 96 of the 138 biryanis, 88 of the 131 sodas and 34 of the 44 energy drinks. Your junk-food rate went from about 710 kcal/day before 2026 to about 1,300 kcal/day in 2026.
+- **Biryani is the biggest problem.** It's the top item by calories and by money ($2,294 spent), and you've had it about 2.0 times a week in 2026.
+- **Drinks add up even though each one seems small.** Sunny D, Soda and Monster together are 249 purchases, about 78,000 kcal or 22 lb.
+- **Takeout is where the money goes.** Biryani, burgers, fried chicken, pizza, Subway and other restaurant meals account for $4,889, 65% of the $7,512 spent on everything in this table.
 
 ## How to read these numbers
 
