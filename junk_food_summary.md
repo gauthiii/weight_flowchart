@@ -1,6 +1,6 @@
 # Junk food I buy most often
 
-From my expense sheet, Aug 2023 – Dec 19, 2026. Generated 2026-12-20 by `update_sheet.py`.
+From my expense sheet, Aug 2023 – Dec 19, 2026. Generated 2026-12-21 by `update_sheet.py`.
 
 ## Summary table
 
