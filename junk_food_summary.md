@@ -1,12 +1,12 @@
 # Junk food I buy most often
 
-From my expense sheet, Aug 2023 – Dec 21, 2026. Generated 2026-12-22 by `update_sheet.py`.
+From my expense sheet, Aug 2023 – Dec 22, 2026. Generated 2026-12-23 by `update_sheet.py`.
 
 ## Summary table
 
 | # | Item | Times bought | $ spent | Est. kcal per purchase | Total kcal | Weight equivalent |
 |---|---|---|---|---|---|---|
-| 1 | Biryani (restaurant / Uber Eats) | 144 | $2,387 | 1,200 | 172,800 | 49.4 lb / 22.4 kg |
+| 1 | Biryani (restaurant / Uber Eats) | 146 | $2,415 | 1,200 | 175,200 | 50.1 lb / 22.7 kg |
 | 2 | Maggi / Top Ramen | 41 | $144 | 1,800 | 73,800 | 21.1 lb / 9.6 kg |
 | 3 | Popeyes / KFC / fried chicken | 67 | $769 | 1,100 | 73,700 | 21.1 lb / 9.6 kg |
 | 4 | Burger King / burger meals | 73 | $1,072 | 1,000 | 73,000 | 20.9 lb / 9.5 kg |
@@ -32,16 +32,16 @@ From my expense sheet, Aug 2023 – Dec 21, 2026. Generated 2026-12-22 by `updat
 | 24 | Monster / Red Bull | 44 | $166 | 230 | 10,120 | 2.9 lb / 1.3 kg |
 | 25 | Oreo milkshakes | 9 | $67 | 700 | 6,300 | 1.8 lb / 0.8 kg |
 | 26 | Fries | 6 | $14 | 400 | 2,400 | 0.7 lb / 0.3 kg |
-| | **Total** | **1,166** | **$7,759** | | **1,098,190 kcal** | **~314 lb / 142 kg** |
+| | **Total** | **1,168** | **$7,787** | | **1,100,590 kcal** | **~314 lb / 143 kg** |
 
 † Cooking staples (ghee, butter, sugar, condiments): these last a long time and are shared, so their calorie numbers are the roughest guesses here.
 
 ## What stands out
 
-- **2026 is much worse than the earlier years.** Of all the purchases since August 2023, 2026 so far has 102 of the 144 biryanis, 94 of the 137 sodas and 37 of the 64 desserts. Your junk-food rate went from about 710 kcal/day before 2026 to about 1,340 kcal/day in 2026.
-- **Biryani is the biggest problem.** It's the top item by calories and by money ($2,387 spent), and you've had it about 2.0 times a week in 2026.
+- **2026 is much worse than the earlier years.** Of all the purchases since August 2023, 2026 so far has 104 of the 146 biryanis, 94 of the 137 sodas and 37 of the 64 desserts. Your junk-food rate went from about 710 kcal/day before 2026 to about 1,340 kcal/day in 2026.
+- **Biryani is the biggest problem.** It's the top item by calories and by money ($2,415 spent), and you've had it about 2.0 times a week in 2026.
 - **Drinks add up even though each one seems small.** Sunny D, Soda and Monster together are 255 purchases, about 80,000 kcal or 23 lb.
-- **Takeout is where the money goes.** Biryani, burgers, fried chicken, pizza, Subway and other restaurant meals account for $5,031, 65% of the $7,759 spent on everything in this table.
+- **Takeout is where the money goes.** Biryani, burgers, fried chicken, pizza, Subway and other restaurant meals account for $5,059, 65% of the $7,787 spent on everything in this table.
 
 ## How to read these numbers
 
