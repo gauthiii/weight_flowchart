@@ -1,6 +1,6 @@
 # Junk food I buy most often
 
-From my expense sheet, Aug 2023 – Dec 27, 2026. Generated 2026-12-28 by `update_sheet.py`.
+From my expense sheet, Aug 2023 – Dec 27, 2026. Generated 2026-12-29 by `update_sheet.py`.
 
 ## Summary table
 
@@ -26,13 +26,13 @@ From my expense sheet, Aug 2023 – Dec 27, 2026. Generated 2026-12-28 by `updat
 | 18 | Popcorn (Act II packs) | 19 | $35 | 1,500 | 28,500 | 8.1 lb / 3.7 kg |
 | 19 | Cheese slices | 25 | $60 | 900 | 22,500 | 6.4 lb / 2.9 kg |
 | 20 | Ketchup / mayo / ranch / jelly † | 37 | $45 | 600 | 22,200 | 6.3 lb / 2.9 kg |
-| 21 | Subway | 18 | $252 | 1,000 | 18,000 | 5.1 lb / 2.3 kg |
-| 22 | Beer / alcohol | 20 | $206 | 900 | 18,000 | 5.1 lb / 2.3 kg |
+| 21 | Beer / alcohol | 22 | $261 | 900 | 19,800 | 5.7 lb / 2.6 kg |
+| 22 | Subway | 18 | $252 | 1,000 | 18,000 | 5.1 lb / 2.3 kg |
 | 23 | Gas-station "Snacks" (QT, airport) | 17 | $178 | 900 | 15,300 | 4.4 lb / 2.0 kg |
 | 24 | Monster / Red Bull | 44 | $166 | 230 | 10,120 | 2.9 lb / 1.3 kg |
 | 25 | Oreo milkshakes | 9 | $67 | 700 | 6,300 | 1.8 lb / 0.8 kg |
 | 26 | Fries | 6 | $14 | 400 | 2,400 | 0.7 lb / 0.3 kg |
-| | **Total** | **1,177** | **$7,873** | | **1,109,740 kcal** | **~317 lb / 144 kg** |
+| | **Total** | **1,179** | **$7,928** | | **1,111,540 kcal** | **~318 lb / 144 kg** |
 
 † Cooking staples (ghee, butter, sugar, condiments): these last a long time and are shared, so their calorie numbers are the roughest guesses here.
 
@@ -41,7 +41,7 @@ From my expense sheet, Aug 2023 – Dec 27, 2026. Generated 2026-12-28 by `updat
 - **2026 is much worse than the earlier years.** Of all the purchases since August 2023, 2026 so far has 107 of the 149 biryanis, 97 of the 140 sodas and 37 of the 64 desserts. Your junk-food rate went from about 710 kcal/day before 2026 to about 1,350 kcal/day in 2026.
 - **Biryani is the biggest problem.** It's the top item by calories and by money ($2,477 spent), and you've had it about 2.1 times a week in 2026.
 - **Drinks add up even though each one seems small.** Sunny D, Soda and Monster together are 258 purchases, about 81,000 kcal or 23 lb.
-- **Takeout is where the money goes.** Biryani, burgers, fried chicken, pizza, Subway and other restaurant meals account for $5,121, 65% of the $7,873 spent on everything in this table.
+- **Takeout is where the money goes.** Biryani, burgers, fried chicken, pizza, Subway and other restaurant meals account for $5,121, 65% of the $7,928 spent on everything in this table.
 
 ## How to read these numbers
 
