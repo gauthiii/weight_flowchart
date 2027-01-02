@@ -1,20 +1,20 @@
 # Junk food I buy most often
 
-From my expense sheet, Aug 2023 – Dec 30, 2026. Generated 2027-01-01 by `update_sheet.py`.
+From my expense sheet, Aug 2023 – Jan 1, 2027. Generated 2027-01-02 by `update_sheet.py`.
 
 ## Summary table
 
 | # | Item | Times bought | $ spent | Est. kcal per purchase | Total kcal | Weight equivalent |
 |---|---|---|---|---|---|---|
-| 1 | Biryani (restaurant / Uber Eats) | 149 | $2,477 | 1,200 | 178,800 | 51.1 lb / 23.2 kg |
+| 1 | Biryani (restaurant / Uber Eats) | 150 | $2,492 | 1,200 | 180,000 | 51.4 lb / 23.3 kg |
 | 2 | Maggi / Top Ramen | 41 | $144 | 1,800 | 73,800 | 21.1 lb / 9.6 kg |
 | 3 | Popeyes / KFC / fried chicken | 67 | $769 | 1,100 | 73,700 | 21.1 lb / 9.6 kg |
 | 4 | Frozen nuggets / strips / patties | 49 | $348 | 1,500 | 73,500 | 21.0 lb / 9.5 kg |
 | 5 | Burger King / burger meals | 73 | $1,072 | 1,000 | 73,000 | 20.9 lb / 9.5 kg |
-| 6 | Nutella / chocolate spread | 34 | $125 | 2,000 | 68,000 | 19.4 lb / 8.8 kg |
+| 6 | Nutella / chocolate spread | 35 | $131 | 2,000 | 70,000 | 20.0 lb / 9.1 kg |
 | 7 | Ice cream | 52 | $256 | 1,200 | 62,400 | 17.8 lb / 8.1 kg |
 | 8 | Ghee / butter † | 16 | $45 | 3,000 | 48,000 | 13.7 lb / 6.2 kg |
-| 9 | Fudge / brownies / cake / cookies | 64 | $247 | 700 | 44,800 | 12.8 lb / 5.8 kg |
+| 9 | Fudge / brownies / cake / cookies | 65 | $249 | 700 | 45,500 | 13.0 lb / 5.9 kg |
 | 10 | Sugar † | 13 | $12 | 3,000 | 39,000 | 11.1 lb / 5.1 kg |
 | 11 | Pizza (Pizza Hut, Domino's, frozen) | 36 | $183 | 1,000 | 36,000 | 10.3 lb / 4.7 kg |
 | 12 | Sunny D / orange juice | 75 | $176 | 480 | 36,000 | 10.3 lb / 4.7 kg |
@@ -22,7 +22,7 @@ From my expense sheet, Aug 2023 – Dec 30, 2026. Generated 2027-01-01 by `updat
 | 14 | Hot dogs / franks / bologna / sausage / buns | 43 | $58 | 800 | 34,400 | 9.8 lb / 4.5 kg |
 | 15 | Chocolate bars (Reese's, Hershey's, Kit Kat) | 76 | $327 | 450 | 34,200 | 9.8 lb / 4.4 kg |
 | 16 | Chips (Lays, Cheetos, Pringles, Kurkure, Bhujia) | 38 | $101 | 900 | 34,200 | 9.8 lb / 4.4 kg |
-| 17 | Buffets / parotta / other restaurant | 22 | $288 | 1,300 | 28,600 | 8.2 lb / 3.7 kg |
+| 17 | Buffets / parotta / other restaurant | 23 | $310 | 1,300 | 29,900 | 8.5 lb / 3.9 kg |
 | 18 | Popcorn (Act II packs) | 19 | $35 | 1,500 | 28,500 | 8.1 lb / 3.7 kg |
 | 19 | Cheese slices | 25 | $60 | 900 | 22,500 | 6.4 lb / 2.9 kg |
 | 20 | Ketchup / mayo / ranch / jelly † | 37 | $45 | 600 | 22,200 | 6.3 lb / 2.9 kg |
@@ -32,16 +32,15 @@ From my expense sheet, Aug 2023 – Dec 30, 2026. Generated 2027-01-01 by `updat
 | 24 | Monster / Red Bull | 44 | $166 | 230 | 10,120 | 2.9 lb / 1.3 kg |
 | 25 | Oreo milkshakes | 9 | $67 | 700 | 6,300 | 1.8 lb / 0.8 kg |
 | 26 | Fries | 6 | $14 | 400 | 2,400 | 0.7 lb / 0.3 kg |
-| | **Total** | **1,185** | **$7,964** | | **1,118,520 kcal** | **~320 lb / 145 kg** |
+| | **Total** | **1,189** | **$8,008** | | **1,123,720 kcal** | **~321 lb / 146 kg** |
 
 † Cooking staples (ghee, butter, sugar, condiments): these last a long time and are shared, so their calorie numbers are the roughest guesses here.
 
 ## What stands out
 
-- **2026 is much worse than the earlier years.** Of all the purchases since August 2023, 2026 so far has 107 of the 149 biryanis, 97 of the 140 sodas and 37 of the 64 desserts. Your junk-food rate went from about 710 kcal/day before 2026 to about 1,360 kcal/day in 2026.
-- **Biryani is the biggest problem.** It's the top item by calories and by money ($2,477 spent), and you've had it about 2.1 times a week in 2026.
+- **Biryani is the biggest problem.** It's the top item by calories and by money ($2,492 spent), and you've had it about 0.0 times a week in 2027.
 - **Drinks add up even though each one seems small.** Sunny D, Soda and Monster together are 259 purchases, about 81,000 kcal or 23 lb.
-- **Takeout is where the money goes.** Biryani, burgers, fried chicken, pizza, Subway and other restaurant meals account for $5,121, 64% of the $7,964 spent on everything in this table.
+- **Takeout is where the money goes.** Biryani, burgers, fried chicken, pizza, Subway and other restaurant meals account for $5,158, 64% of the $8,008 spent on everything in this table.
 
 ## How to read these numbers
 
